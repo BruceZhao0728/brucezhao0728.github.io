@@ -14,7 +14,23 @@
         <p>{{text:about.hometown}}</p>
         <br>
         <p>{{text:about.hobbies}}</p>
-    </div><figure class="about-photo"><img src="/img/index/avatar-480.webp" alt="{{text:about.photo.alt}}" loading="lazy" width="480" height="360" srcset="/img/index/avatar-480.webp 480w, /img/index/avatar-960.webp 960w" sizes="(max-width: 680px) 100vw, 50vw" decoding="async"><figcaption>{{text:about.photo.caption}}</figcaption></figure></div>
+    </div><figure class="about-photo"><img src="/img/index/avatar-480.webp" alt="{{text:about.photo.alt}}" loading="lazy" width="480" height="480" srcset="/img/index/avatar-480.webp 480w, /img/index/avatar-960.webp 960w" sizes="(max-width: 680px) 100vw, 50vw" decoding="async">
+      <figcaption><button class="caption-trigger" type="button" popovertarget="caption-story" aria-haspopup="dialog"><span>{{text:about.photo.caption}}</span><span class="caption-info" aria-hidden="true">i</span><span class="sr-only"> — {{text:about.photo.story.open}}</span></button></figcaption>
+    </figure></div>
+    <aside id="caption-story" class="caption-story" popover role="dialog" aria-labelledby="caption-story-title">
+      <button class="caption-story-close" type="button" popovertarget="caption-story" popovertargetaction="hide" aria-label="{{text:about.photo.story.close}}">×</button>
+      <p class="caption-story-eyebrow">{{text:about.photo.story.eyebrow}}</p>
+      <h2 id="caption-story-title" lang="zh-CN">思源致远，茶颜悦色</h2>
+      <dl>
+        <dt>{{text:about.photo.story.roots.title}}</dt>
+        <dd>{{text:about.photo.story.roots.description}}</dd>
+        <dt>{{text:about.photo.story.garden.title}}</dt>
+        <dd>{{text:about.photo.story.garden.description}}</dd>
+        <dt>{{text:about.photo.story.home.title}}</dt>
+        <dd>{{text:about.photo.story.home.description}}</dd>
+      </dl>
+      <p class="caption-story-note">{{text:about.photo.story.note}}</p>
+    </aside>
 </section>
 <section class="section">
     <h2>{{text:education.heading}}</h2>

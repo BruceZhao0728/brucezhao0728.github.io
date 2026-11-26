@@ -30,8 +30,38 @@
       "en": "In my spare time, I enjoy music, traveling, and badminton. I believe that continuous learning and knowledge sharing make us better."
     },
     "photo": {
-      "alt": { "zh": "海天一色", "en": "Sky and sea in one view" },
-      "caption": { "zh": "镜头中的一刻", "en": "A moment through my lens" }
+      "alt": { "zh": "校园晨光下的羽球少年", "en": "A young badminton player in the campus morning light" },
+      "caption": { "zh": "思源致远，茶颜悦色", "en": "Rooted in gratitude, steeped in joy." },
+      "story": {
+        "open": { "zh": "读读这句话背后的小故事", "en": "Read the story behind this caption" },
+        "close": { "zh": "关闭说明", "en": "Close the story" },
+        "eyebrow": { "zh": "八个字，几份牵挂", "en": "Eight characters, a few things close to my heart" },
+        "roots": {
+          "title": { "zh": "思源致远 · 交大", "en": "思源致远 · My roots at SJTU" },
+          "description": {
+            "zh": "“思源”呼应交大校训“饮水思源，爱国荣校”；“思源”和“致远”也是交大校园里熟悉的名字。记得来处，也心向远方。",
+            "en": "“思源” means remembering one's source, echoing SJTU’s motto about gratitude and service to the country and university. Both “思源” and “致远” (reaching far) are familiar names on campus: a reminder of where I come from and where I hope to go."
+          }
+        },
+        "garden": {
+          "title": { "zh": "茶园 · 清华叉院", "en": "茶园 · A tea garden at Tsinghua" },
+          "description": {
+            "zh": "清华交叉信息研究院的昵称是“叉院”，谐音“茶园”。于是，入学叉院也有了一个轻松的说法：“品茶成功”。",
+            "en": "Tsinghua’s Institute for Interdisciplinary Information Sciences is nicknamed “叉院” (Cha Yuan), a playful near-homophone of “茶园,” or tea garden. Getting admitted is jokingly described as “品茶成功”: a successful tea tasting."
+          }
+        },
+        "home": {
+          "title": { "zh": "茶颜悦色 · 湖南", "en": "茶颜悦色 · A taste of Hunan" },
+          "description": {
+            "zh": "茶颜悦色是家乡湖南很有名、也是我很喜欢的奶茶品牌。借它的名字，装下一点乡情，也添一点日常的甜。",
+            "en": "“茶颜悦色” is a well-known milk tea brand from my home province, Hunan, and a personal favorite. Its name brings a little taste of home and some everyday sweetness into the caption."
+          }
+        },
+        "note": {
+          "zh": "交大的来处、清华的期待、家乡的味道，都藏在这八个字里。",
+          "en": "The English caption keeps a little of the wordplay: “rooted” recalls gratitude and belonging, while “steeped” evokes both brewing tea and being immersed in joy."
+        }
+      }
     }
   },
   "education": {

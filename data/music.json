@@ -283,6 +283,15 @@
             "cover": "/img/interests/music/krystian_zimerman_beethoven-480.webp",
             "description": "贝多芬早期代表作，展现了古典主义的优雅与力量",
             "videoUrl": "https://www.bilibili.com/video/BV1mp4y1q7cG"
+        },
+        {
+            "id": "tchaikovsky-swan-lake",
+            "titleCn": "柴可夫斯基：天鹅湖",
+            "titleEn": "Tchaikovsky: Swan Lake",
+            "artist": "Mstislav Rostropovich & Berliner Philharmoniker",
+            "cover": "/img/interests/music/berliner_philharmoniker_tschaikovsky_ballet_suites-480.webp",
+            "description": "柴可夫斯基的经典芭蕾舞剧音乐，旋律优美，情感丰富",
+            "videoUrl": "https://www.bilibili.com/video/BV1sz421d7Ud"
         }
     ],
     "western-pop": [

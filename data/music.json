@@ -236,6 +236,24 @@
             "cover": "/img/interests/music/joey_yung_hacken_lee_concert_2015-480.webp",
             "description": "<i>明明在附近 又不告诉你 太多恋爱这样告终<br>怕在离场后接到迟来情信 其时和旁人在抱拥</i>",
             "videoUrl": "https://www.bilibili.com/video/BV1Zr4y1T7jE"
+        },
+        {
+            "id": "miriam-yeung-kissing-everywhere",
+            "titleCn": "处处吻",
+            "titleEn": "Kissing Everywhere",
+            "artist": "杨千嬅 | Miriam Yeung",
+            "cover": "/img/interests/music/miriam_yeung_electric_girl-480.webp",
+            "description": "<i>你小心 一吻便颠倒众生<br>一吻便救一个人<br>给你拯救的体温<br>总会再捐给某人</i>",
+            "videoUrl": "https://www.bilibili.com/video/BV1tt411C7nR"
+        },
+        {
+            "id": "eason-chan-today-next-year",
+            "titleCn": "明年今日",
+            "titleEn": "Today Next Year",
+            "artist": "陈奕迅 | Eason Chan",
+            "cover": "/img/interests/music/eason_chan_the_line_up-480.webp",
+            "description": "<i>明年今日<br>别要再失眠 床褥都改变<br>如果有幸会面 或在同伴新婚的盛宴<br>惶惑地等待你出现</i>",
+            "videoUrl": "https://www.bilibili.com/video/BV1fv411y7BV"
         }
     ],
     "classical": [

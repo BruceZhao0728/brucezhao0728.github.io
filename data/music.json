@@ -135,6 +135,51 @@
             "cover": "/img/interests/music/she_play-480.webp",
             "description": "<i>五月的天 刚诞生的夏天<br>我们之间 才完成的爱恋<br>紧握的手里面 有好多明天</i>",
             "videoUrl": "https://www.bilibili.com/video/BV1NK4y1P7zA/"
+        },
+        {
+            "id": "she-its-quiet-now",
+            "titleCn": "安静了",
+            "titleEn": "It's Quiet Now",
+            "artist": "S.H.E",
+            "cover": "/img/interests/music/she_fm_she-480.webp",
+            "description": "<i>分开是一种解脱 让你好好的想过<br>我想要的那片天空 你是不是能够给我</i>",
+            "videoUrl": "https://www.bilibili.com/video/BV1Ax41167dp"
+        },
+        {
+            "id": "she-not-yet-lovers",
+            "titleCn": "恋人未满",
+            "titleEn": "Not Yet Lovers",
+            "artist": "S.H.E",
+            "cover": "/img/interests/music/she_girls_dorm-480.webp",
+            "description": "<i>再靠近一点点 就让你牵手<br>再勇敢一点点 我就跟你走<br>你还等什么 时间已经不多<br>再下去只好只做朋友</i>",
+            "videoUrl": "https://www.bilibili.com/video/BV1kK4y1X7pc"
+        },
+        {
+            "id": "stephanie-sun-brace-brace",
+            "titleCn": "飞瀑而下",
+            "titleEn": "Brace, Brace",
+            "artist": "孙燕姿 | Stephanie Sun",
+            "cover": "/img/interests/music/stephanie_sun_brace_brace-480.webp",
+            "description": "<i>在飞瀑而下的瞬间你是唯一<br>拥抱着那失灵的心自由落体<br>从来都小心翼翼 穿梭了光年万里<br>没有一丝畏惧</i>",
+            "videoUrl": "https://www.bilibili.com/video/BV1nrPpztEJm"
+        },
+        {
+            "id": "stephanie-sun-encounter",
+            "titleCn": "遇见",
+            "titleEn": "Encounter",
+            "artist": "孙燕姿 | Stephanie Sun",
+            "cover": "/img/interests/music/stephanie_sun_the_moment-480.webp",
+            "description": "<i>我遇见谁 会有怎样的对白<br>我等的人 他在多远的未来<br>我听见风 来自地铁和人海<br>我排着队 拿着爱的号码牌</i>",
+            "videoUrl": "https://www.bilibili.com/video/BV1Q44y1M7bB"
+        },
+        {
+            "id": "sodagreen-little-love-song",
+            "titleCn": "小情歌",
+            "titleEn": "Little Love Song",
+            "artist": "苏打绿 | Sodagreen",
+            "cover": "/img/interests/music/sodagreen_little_universe-480.webp",
+            "description": "<i>这是一首简单的小情歌 唱着我们心头的白鸽<br>我想我很适合 当一个歌颂者 青春在风中飘着</i>",
+            "videoUrl": "https://www.bilibili.com/video/BV1vz4y117h9"
         }
     ],
     "cantopop": [
